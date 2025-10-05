@@ -1,0 +1,5 @@
+{
+  "name": "Universal App Logic Graph",
+  "description": "A visual tool for mapping application behavior using a human-readable, stack-agnostic graph. Define pages, actions, logic, and data flows to create a clear blueprint for product managers and developers.",
+  "requestFramePermissions": []
+}
